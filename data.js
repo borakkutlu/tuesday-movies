@@ -1,11 +1,11 @@
 window.MOVIE_DATA = {
- "generated_at": "2026-11-13T20:14",
+ "generated_at": "2026-11-20T20:00",
  "earliest": "18:15",
  "tuesdays": [
-  "2026-11-17",
   "2026-11-24",
   "2026-12-01",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-15"
  ],
  "theaters": [
   {
@@ -22,6 +22,64 @@ window.MOVIE_DATA = {
   }
  ],
  "movies": [
+  {
+   "title": "Andre Rieu's 2026 Christmas Concert: Let it Snow",
+   "details": {
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/andre-rieus-2026-christmas-concert-let-it-snow-poster.jpg",
+    "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu’s 2026 Christmas Concert – Let It Snow. This heartwarming festive spectacular, filled with beloved Christmas classics, enchanting waltzes, and magical surprises, will leave you smiling long after the final encore. Joined by his world-famous Johann Strauss Orchestra, exceptional sopranos, and a powerful 120-voice male choir, André brings the spirit of Christmas to life in an unforgettable musical event. Overflowing with music, laughter, and holiday cheer, this concert is perfect for the whole family. Whether you’re surrounded by snow or simply dreaming of it, experience the magic of Christmas on the big screen with those you love. Wrap up your year with Let It Snow – only in cinemas!",
+    "runtime": 170,
+    "genres": [
+     "Special Event"
+    ],
+    "rating": "NR",
+    "release": "2026-12-13"
+   },
+   "links": {
+    "3674": "https://www.emagine-entertainment.com/movies/andre-rieus-2026-christmas-concert-let-it-snow/"
+   },
+   "showtimes": {
+    "2026-12-15": {
+     "3674": [
+      {
+       "time": "19:00",
+       "format": "",
+       "ticket_url": null
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "André Rieu's 2026 Christmas Concert: Let it snow!",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/fa/9e/fa9ed0958697de00125bd43552f89400.jpg",
+    "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu's 2026 Christmas Concert – Let It Snow. This heartwarming festive spectacular, filled with beloved Christmas classics, enchanting waltzes, and magical surprises, will leave you smiling long after the final encore.\n \nJoined by his world-famous Johann Strauss Orchestra, exceptional sopranos, and a powerful 120-voice male choir, André brings the spirit of Christmas to life in an unforgettable musical event. Overflowing with music, laughter, and holiday cheer, this concert is perfect for the whole family.\n \nWhether you're surrounded by snow or simply dreaming of it, experience the magic of Christmas on the big screen with those you love. Wrap up your year with Let It Snow – only in theatres!\n \nIncludes one 15-minute intermission.",
+    "runtime": 165,
+    "genres": [
+     "Concert"
+    ],
+    "cast": [
+     "André Rieu"
+    ],
+    "directors": [
+     "André Rieu"
+    ],
+    "video": "https://m.boxoffice.media/mp4/414209_high.mp4",
+    "release": "2026-12-13"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-12-15": {
+     "X0TUX": [
+      {
+       "time": "19:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e03834ba-3550-5991-aca4-92572c158b9a"
+      }
+     ]
+    }
+   }
+  },
   {
    "title": "Behemoth!",
    "details": {
@@ -107,17 +165,15 @@ window.MOVIE_DATA = {
   {
    "title": "Clayface",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/clayface-poster-600x889.jpg",
+    "poster": "https://cms-assets.webediamovies.pro/production/275/8c8e62ff26777d35c96bedc336d00ea9.jpg",
     "synopsis": "“Clayface” unravels one man’s horrifying descent from rising Hollywood star to revenge-filled monster in a story that explores the loss of one’s identity and humanity, corrosive love, and the dark underbelly of scientific ambition.",
-    "runtime": 108,
+    "runtime": 109,
     "genres": [
      "Horror",
-     "Sci-fi",
-     "Thriller"
+     "Thriller",
+     "Drama"
     ],
     "rating": "R",
-    "youtube": "KCR-rz0YfD4",
-    "release": "2026-10-23",
     "cast": [
      "Tom Rhys Harries",
      "Naomi Ackie",
@@ -129,55 +185,17 @@ window.MOVIE_DATA = {
     "directors": [
      "James Watkins"
     ],
-    "video": "https://m.boxoffice.media/mp4/382489_high.mp4"
+    "video": "https://m.boxoffice.media/mp4/382489_high.mp4",
+    "release": "2026-10-23"
    },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/clayface/"
-   },
+   "links": {},
    "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "13:20",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "16:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "18:40",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "21:50",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
+    "2026-11-24": {
      "X0TUX": [
       {
-       "time": "13:45",
+       "time": "22:10",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d5a507e7-8491-584b-90f3-10fd83fe471f"
-      },
-      {
-       "time": "16:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ccb34da4-ab0d-58ff-bea6-27d8325f880f"
-      },
-      {
-       "time": "19:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a539a798-09fe-5553-b5c9-f93fa57654cb"
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/98517d00-c145-5026-98f2-be3db55f2a8f"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2cb45b8e-57de-5987-b033-3b7ad7347aba"
       }
      ]
     }
@@ -215,12 +233,12 @@ window.MOVIE_DATA = {
     "2026-11-24": {
      "3674": [
       {
-       "time": "14:00",
+       "time": "15:15",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "18:00",
+       "time": "18:10",
        "format": "",
        "ticket_url": null
       },
@@ -234,17 +252,17 @@ window.MOVIE_DATA = {
       {
        "time": "14:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8cc5bd7b-54b4-5225-a0a2-0c9ef87f4127"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/3a2d5a9a-2a29-507a-bb73-5c88fe3fbefe"
       },
       {
        "time": "18:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e6ec8664-ff0b-5b0d-8cb0-c6ae7ae973c4"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/539b2087-0831-51cd-8e6a-1166ae9c46ab"
       },
       {
        "time": "21:40",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4f3002b6-f23e-5d3d-b23b-1787a4a7adea"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1b452b73-2167-56ff-ad72-119035288bc1"
       }
      ]
     },
@@ -306,7 +324,7 @@ window.MOVIE_DATA = {
    "details": {
     "poster": "https://all.web.img.acsta.net/img/2a/9d/2a9d058f2d3e1e1c79395637abfa8043.jpg",
     "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, “Hexed,” an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-    "runtime": 109,
+    "runtime": 106,
     "genres": [
      "Animation",
      "Family",
@@ -318,15 +336,14 @@ window.MOVIE_DATA = {
     "cast": [
      "Hailee Steinfeld",
      "Rashida Jones",
+     "Jodie Foster",
+     "Walton Goggins",
      "Tracey Ullman",
-     "Stephen Fry",
-     "Emilie-Claire Barlow",
-     "Jim Hanks"
+     "Stephen Fry"
     ],
     "directors": [
      "Fawn Veerasunthorn",
-     "Jason Hand",
-     "Josie Trinidad"
+     "Jason Hand"
     ],
     "video": "https://m.boxoffice.media/mp4/399781_high.mp4",
     "release": "2026-11-25"
@@ -349,6 +366,11 @@ window.MOVIE_DATA = {
        "time": "19:30",
        "format": "",
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f45e8722-1be9-5c02-aead-62f86db25272"
+      },
+      {
+       "time": "21:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/db213070-d7fb-5a1a-b1a0-e4e3a58321d3"
       }
      ]
     },
@@ -455,162 +477,88 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-11-17": {
+    "2026-11-24": {
      "X0TUX": [
       {
        "time": "10:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/93802f94-26fc-5e89-9787-e8966a5adbef"
-      },
-      {
-       "time": "13:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1d16f755-a244-50cc-948b-8fc0c52e358b"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6fab6c78-042d-5bde-b613-8d6590e0e6bc"
       },
       {
        "time": "15:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c0f481a6-2b10-5ac1-afe6-e16c7c257aa8"
-      },
-      {
-       "time": "18:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/24e030e8-2cad-5712-8a33-a50f2ccb626f"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/69e3438a-1a29-5b7c-a8e2-d0dc14057d6b"
       }
      ]
     }
    }
   },
   {
-   "title": "Drummer Boy",
+   "title": "Dune: Part Three Insider Screenings",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/09/drummer-boy-poster-600x889.jpg",
-    "synopsis": "In this epic musical, two brothers are driven onto opposite sides of the American Revolutionary War. With love, loyalty, and family caught in the crossfire, each must decide who he will become, as the fight for freedom turns into a deeply personal battle for forgiveness.",
-    "runtime": 129,
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/08/DuneInsider-600x889.jpg",
+    "synopsis": "From Warner Bros. Pictures and Legendary Pictures comes Dune: Part Three, bringing Academy Award-nominated filmmaker Denis Villeneuve’s epic trilogy to a breathtaking conclusion. \n Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most. \n The film stars Oscar nominee Timothée Chalamet, Zendaya, Jason Momoa, Oscar nominee Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, with Oscar nominee Charlotte Rampling, with Anya Taylor-Joy, and Robert Pattinson, and Oscar winner Javier Bardem. \n Villeneuve directs from a screenplay by Villeneuve and Brian K. Vaughan, based on the novels written by Frank Herbert. The film is produced by Oscar nominees Mary Parent, Cale Boyter, Villeneuve and Tanya Lapointe, and Joe Caracciolo, and executive produced by Joshua Grode, Thomas Tull, Herbert W. Gains, Brian Herbert, Byron Merritt, Kim Herbert, Kevin J. Anderson, Richard P. Rubinstein, John Harrison and Jessica Derhammer. \n Joining Villeneuve behind the camera are Oscar-winning director of photography Linus Sandgren, Oscar-winning production designer Patrice Vermette, Oscar-winning editor Joe Walker, Oscar nominated costume designer Jacqueline West, Oscar-nominated casting director Francine Maisler, and Oscar-winning composer Hans Zimmer. \n Warner Bros. Pictures and Legendary Pictures Present A Legendary Pictures Production, A Film By Denis Villeneuve, Dune: Part Three, only in cinemas December 17, 2026. The film will be distributed worldwide by Warner Bros. Pictures and in China by Legendary East.",
+    "runtime": 150,
     "genres": [
      "Action",
-     "Family Film",
-     "Musical"
+     "Adventure",
+     "Drama"
     ],
     "rating": "PG-13",
-    "youtube": "wlm_vxf4PaM",
-    "release": "2026-11-06",
-    "cast": [
-     "Joel David Smallbone",
-     "Lucas Leach",
-     "Beth Easdown",
-     "Kenneth Barry"
-    ],
-    "directors": [
-     "Ben Smallbone",
-     "Joel David Smallbone"
-    ],
-    "video": "https://m.boxoffice.media/mp4/415960_high.mp4"
+    "youtube": "NdvqHc56lE0",
+    "release": "2026-12-15"
    },
    "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/drummer-boy/"
+    "3674": "https://www.emagine-entertainment.com/movies/dune-part-three-insider-screenings/"
    },
    "showtimes": {
-    "2026-11-17": {
+    "2026-12-15": {
      "3674": [
       {
-       "time": "13:10",
-       "format": "",
+       "time": "18:00",
+       "format": "Emx",
        "ticket_url": null
-      },
-      {
-       "time": "16:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "18:50",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
-     "X0TUX": [
-      {
-       "time": "10:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/158d2993-2d3c-5110-8aa1-c6b9f4905e2e"
-      },
-      {
-       "time": "13:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/df6a329d-53ce-560b-83c8-e6ed83e8c0b3"
-      },
-      {
-       "time": "16:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6a84cccc-f3ae-5683-a588-8261610e77bd"
       }
      ]
     }
    }
   },
   {
-   "title": "Dune: Part One Reissue (2026)",
+   "title": "Dune: Part Three Insider Screenings in IMAX",
    "details": {
-    "poster": "https://cms-assets.webediamovies.pro/production/275/c1e799f914b3c598e9f67674a9e92068.JPG",
-    "synopsis": "A mythic and emotionally charged hero's journey, Dune tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, who must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential only those who can conquer their fear will survive.",
-    "runtime": 166,
+    "poster": "https://cms-assets.webediamovies.pro/production/275/ba0b8425674b9184797d8f1cb05d959c.jpg",
+    "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve’s trilogy.",
     "genres": [
-     "Science fiction",
-     "Drama"
-    ],
-    "rating": "PG-13",
-    "cast": [
-     "Timothée Chalamet",
-     "Rebecca Ferguson",
-     "Oscar Isaac"
-    ],
-    "directors": [
-     "Denis Villeneuve"
-    ],
-    "release": "2026-11-13"
-   },
-   "links": {},
-   "showtimes": {
-    "2026-11-17": {
-     "X0TUX": [
-      {
-       "time": "14:45",
-       "format": "IMAX, Recliners",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e1d7708a-93e3-5ccd-994c-4071d2bce7b6"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "title": "Dune: Part Two Reissue (2026)",
-   "details": {
-    "poster": "https://cms-assets.webediamovies.pro/production/275/755cdcf3a1391f977f6c1541db3fce7f.JPG",
-    "runtime": 177,
-    "genres": [
-     "Science fiction",
-     "Drama"
+     "Action",
+     "Adventure",
+     "Science fiction"
     ],
     "rating": "PG-13",
     "cast": [
      "Timothée Chalamet",
      "Zendaya",
-     "Rebecca Ferguson"
+     "Jason Momoa",
+     "Anya Taylor-Joy",
+     "Florence Pugh"
     ],
     "directors": [
      "Denis Villeneuve"
     ],
-    "release": "2026-11-13"
+    "release": "2026-12-15"
    },
    "links": {},
    "showtimes": {
-    "2026-11-17": {
+    "2026-12-15": {
      "X0TUX": [
       {
-       "time": "11:00",
+       "time": "18:00",
        "format": "IMAX, Recliners",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8aa46f44-b06f-5bbc-a3b1-450d9b59a57e"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/201de39b-57dd-5e5f-a58e-044f5921aec8"
+      },
+      {
+       "time": "21:30",
+       "format": "IMAX, Recliners",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1bf0cd21-cd62-562d-805b-329328fd8bb1"
       }
      ]
     }
@@ -647,69 +595,54 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/ebenezer-2/"
    },
    "showtimes": {
-    "2026-11-17": {
+    "2026-11-24": {
      "3674": [
       {
-       "time": "13:00",
-       "format": "Emx",
-       "ticket_url": null
-      },
-      {
-       "time": "14:30",
+       "time": "13:15",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "15:45",
+       "time": "16:00",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "17:15",
+       "time": "18:40",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "18:45",
-       "format": "Emx",
-       "ticket_url": null
-      },
-      {
-       "time": "20:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "21:15",
+       "time": "21:20",
        "format": "",
        "ticket_url": null
       }
      ],
      "X0TUX": [
       {
-       "time": "10:10",
+       "time": "10:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/26a9b1e1-28f3-55e4-ab42-8ce598b262ef"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e0cce1b5-0e0c-5e8b-a869-53632ab89e3c"
       },
       {
-       "time": "13:20",
+       "time": "13:40",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/309e3930-42e6-5437-a1c2-baac5a9fad8e"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1b4273d5-3f30-5a32-b9d0-d2fe4a4f052b"
       },
       {
-       "time": "16:10",
+       "time": "16:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/108f1ca0-3d33-5ffd-a2ea-376828fc664f"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8f04d822-0759-592f-b907-3a7cdcdf6b0f"
       },
       {
-       "time": "19:00",
+       "time": "19:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6d58978b-8cf0-5fe5-bf28-1b5d886ad392"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/11b39917-32d2-59b6-85ef-f32556adf16e"
       },
       {
        "time": "22:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/83a110e6-edc8-5631-90e9-5769215b6e40"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9ad28a18-bef9-529d-a5fc-8ec0430842a0"
       }
      ]
     }
@@ -837,6 +770,44 @@ window.MOVIE_DATA = {
    }
   },
   {
+   "title": "ENE Repeat",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/95/56/955601beb25b046396e49ea316022936.jpg",
+    "synopsis": "ENE Repeat reunites a close-knit group of friends as they embark on another unforgettable journey, where old memories, new adventures, and unexpected twists test their friendship.",
+    "runtime": 155,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ],
+    "rating": "NR",
+    "cast": [
+     "Vishwak Sen",
+     "Abhinav Gomatam",
+     "Maganti Srinath",
+     "Venkatesh Kakumanu",
+     "Shivathmika Rajashekar",
+     "Anisha Ambrose"
+    ],
+    "directors": [
+     "Tharun Bhascker Dhaassyam"
+    ],
+    "video": "https://m.boxoffice.media/mp4/421280_high.mp4",
+    "release": "2026-11-19"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-11-24": {
+     "X0TUX": [
+      {
+       "time": "14:50",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/261a0ffb-37b0-58ca-b013-91ab6a414cbe"
+      }
+     ]
+    }
+   }
+  },
+  {
    "title": "Focker-in-Law",
    "details": {
     "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/focker-in-law-poster-600x948.jpg",
@@ -849,12 +820,12 @@ window.MOVIE_DATA = {
     "youtube": "vyISuWUWcFs",
     "release": "2026-11-25",
     "cast": [
-     "Ben Stiller",
      "Robert De Niro",
-     "Ariana Grande",
+     "Ben Stiller",
+     "Owen Wilson",
      "Teri Polo",
      "Blythe Danner",
-     "Owen Wilson"
+     "Skyler Gisondo"
     ],
     "directors": [
      "John Hamburg"
@@ -921,16 +892,13 @@ window.MOVIE_DATA = {
   {
    "title": "Ghost Soldier",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/ghost-soldier-poster.jpg",
-    "synopsis": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+    "poster": "https://all.web.img.acsta.net/img/c9/22/c922edc60c61a6f1dab2e968685f57f7.jpg",
+    "synopsis": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry “Fitz” Fitzgerald, a solitary man with a mysterious past, living a quiet life off the grid in his hometown. But when a powerful foreign corporation descends on his community determined to seize his and his neighbors’ land for a massive payday, Fitz takes action — he’s actually a former Special Forces soldier and advanced weapons developer. Armed with weapons no one has ever seen, a lifetime of lethal military training, and an unwavering code of justice, Fitz becomes the one thing his enemies never anticipated: a one-man war they can’t win.",
     "runtime": 90,
     "genres": [
-     "Action",
-     "Thriller"
+     "Action"
     ],
     "rating": "PG-13",
-    "youtube": "l0pTZqZWs-c",
-    "release": "2026-11-11",
     "cast": [
      "Jim Caviezel",
      "Olivia Thirlby",
@@ -942,65 +910,17 @@ window.MOVIE_DATA = {
     "directors": [
      "William Eubank"
     ],
-    "video": "https://m.boxoffice.media/mp4/403290_high.mp4"
+    "video": "https://m.boxoffice.media/mp4/403290_high.mp4",
+    "release": "2026-11-11"
    },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/ghost-soldier/"
-   },
+   "links": {},
    "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "13:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "15:15",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "17:30",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "19:45",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
+    "2026-11-24": {
      "X0TUX": [
       {
-       "time": "11:15",
+       "time": "10:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/03c81305-647c-5191-9737-f556c111b38b"
-      },
-      {
-       "time": "13:45",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c6cb71a6-6404-556a-96e5-f890b70036b1"
-      },
-      {
-       "time": "16:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8cab519d-b669-553b-bb88-98c1b13b81bc"
-      },
-      {
-       "time": "19:05",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e2598f09-ab88-5ce2-b24c-aa20ac537805"
-      },
-      {
-       "time": "21:50",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/13dc9f7f-2c5c-5046-b661-685513fd6c30"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/77ee4dc0-117c-51dd-8468-fccadaeb079f"
       }
      ]
     }
@@ -1009,17 +929,13 @@ window.MOVIE_DATA = {
   {
    "title": "Godzilla Minus Zero",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/GMZ_NoImax-600x889.jpg",
-    "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. \n Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. \n There is no third time. Everything ends here.",
+    "poster": "https://all.web.img.acsta.net/img/e3/0d/e30d20660bb4e021010d24f5af9e6df6.jpg",
+    "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life.\n\nJust as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant.\n \nThere is no third time. Everything ends here.",
     "runtime": 135,
     "genres": [
-     "Action",
-     "Drama",
-     "Horror"
+     "Science fiction"
     ],
     "rating": "R",
-    "youtube": "Xmy-Z3dHMd8",
-    "release": "2026-11-06",
     "cast": [
      "Ryûnosuke Kamiki",
      "Minami Hamabe",
@@ -1031,80 +947,32 @@ window.MOVIE_DATA = {
     "directors": [
      "Takashi Yamazaki"
     ],
-    "video": "https://m.boxoffice.media/mp4/379219_high.mp4"
+    "video": "https://m.boxoffice.media/mp4/379219_high.mp4",
+    "release": "2026-11-06"
    },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/godzilla-minus-zero/"
-   },
+   "links": {},
    "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "13:40",
-       "format": "JapanSub",
-       "ticket_url": null
-      },
-      {
-       "time": "15:45",
-       "format": "Emx, JapanSub",
-       "ticket_url": null
-      },
-      {
-       "time": "16:45",
-       "format": "JapanSub",
-       "ticket_url": null
-      },
-      {
-       "time": "18:20",
-       "format": "JapanSub",
-       "ticket_url": null
-      },
-      {
-       "time": "19:45",
-       "format": "JapanSub",
-       "ticket_url": null
-      },
-      {
-       "time": "21:30",
-       "format": "Emx, JapanSub",
-       "ticket_url": null
-      }
-     ],
+    "2026-11-24": {
      "X0TUX": [
       {
        "time": "11:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/69fb5038-343a-5c63-a80b-3a85c9391d36"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a365e6fb-60fb-5c60-ad80-b1278c1dbe5b"
       },
       {
-       "time": "14:45",
+       "time": "15:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/77a9c02b-c291-5687-83ec-3cd47e43c7d7"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/79561929-5484-534e-8475-20a9013ebb1d"
       },
       {
-       "time": "18:00",
+       "time": "18:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2397a0d7-d8d6-5620-8023-6993c324fdd0"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8c1625db-45b5-58c7-81d9-ed6aa9c64cc9"
       },
       {
-       "time": "18:45",
+       "time": "21:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e1ba9a6d-5b5b-5d5e-80f3-e4b753553c28"
-      },
-      {
-       "time": "20:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e2a5ca23-5ce9-5fca-a646-0cf1f4bd1735"
-      },
-      {
-       "time": "21:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ff8aebd1-f6a9-59a2-a774-86592e37b441"
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a48220ac-6e08-58ae-bc29-72092bf5e7b0"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/aa4c8b34-237f-510d-9d6d-85c2cc0cdd94"
       }
      ]
     }
@@ -1168,27 +1036,27 @@ window.MOVIE_DATA = {
       {
        "time": "10:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e66dd930-2175-5650-93d9-9e8c3136b10c"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4678b913-00cc-536d-ad54-182345840607"
       },
       {
        "time": "13:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/bc2dcf94-841b-5974-8907-f4f1f05245e0"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f645051b-7f32-5741-87bd-247188525323"
       },
       {
        "time": "16:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/01055303-9a27-5a15-9e8b-ad6e2e5b87f7"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/654169ba-d0ff-5e44-b3a3-77ac85376264"
       },
       {
        "time": "18:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f2670f9e-478f-522b-b403-ad1801c1bd92"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4949bea1-2cdf-5c0c-9d4b-fa4b328cabec"
       },
       {
        "time": "21:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/79d4a374-048c-5731-a119-7fd36c72a4bf"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9c1bc388-3594-5cad-b515-004ea31b4570"
       }
      ]
     },
@@ -1317,17 +1185,15 @@ window.MOVIE_DATA = {
   {
    "title": "How to Rob a Bank",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/09/HowToRobABank.jpg",
-    "synopsis": "In HOW TO ROB A BANK, a crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their beliefs – and their most ambitious heist yet.",
+    "poster": "https://all.web.img.acsta.net/img/cc/70/cc70fdfb19474a817faf9c966584b365.jpg",
+    "synopsis": "In HOW TO ROB A BANK, a crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their beliefs - and their most ambitious heist yet.",
     "runtime": 121,
     "genres": [
      "Action",
-     "Comedy",
-     "Crime"
+     "Thriller",
+     "Detective"
     ],
     "rating": "R",
-    "youtube": "ORxw68y3lyw",
-    "release": "2026-11-13",
     "cast": [
      "Nicholas Hoult",
      "Pete Davidson",
@@ -1339,55 +1205,17 @@ window.MOVIE_DATA = {
     "directors": [
      "David Leitch"
     ],
-    "video": "https://m.boxoffice.media/mp4/387229_high.mp4"
+    "video": "https://m.boxoffice.media/mp4/387229_high.mp4",
+    "release": "2026-11-13"
    },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/how-to-rob-a-bank/"
-   },
+   "links": {},
    "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "13:30",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "16:15",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "19:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "21:45",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
+    "2026-11-24": {
      "X0TUX": [
       {
-       "time": "12:30",
+       "time": "10:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ee38c3c7-01a7-5e97-bb2b-d5e99e2a04d4"
-      },
-      {
-       "time": "15:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/0d413152-529f-5a0a-8484-e63208a7fdee"
-      },
-      {
-       "time": "18:40",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a5c3d788-fc12-5209-b5d4-2ac3c14cecd7"
-      },
-      {
-       "time": "21:40",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/479a83d8-d431-5a84-b24d-3525b34f9812"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8a75eadd-7b9a-56ba-a5d5-365b9bf82af8"
       }
      ]
     }
@@ -1396,7 +1224,7 @@ window.MOVIE_DATA = {
   {
    "title": "I Play Rocky",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/i-play-rocky-poster.jpg",
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/IPlayRocky-600x889.jpg",
     "synopsis": "I PLAY ROCKY is an electrifying true story about an unknown actor with an unshakable belief that he wasn’t just meant to write Rocky–he was meant to be Rocky Balboa. Told “no” at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
     "runtime": 128,
     "genres": [
@@ -1427,7 +1255,7 @@ window.MOVIE_DATA = {
     "2026-11-24": {
      "3674": [
       {
-       "time": "12:45",
+       "time": "12:30",
        "format": "",
        "ticket_url": null
       },
@@ -1437,7 +1265,7 @@ window.MOVIE_DATA = {
        "ticket_url": null
       },
       {
-       "time": "18:45",
+       "time": "18:50",
        "format": "",
        "ticket_url": null
       },
@@ -1478,41 +1306,6 @@ window.MOVIE_DATA = {
    }
   },
   {
-   "title": "Itllu Arjuna",
-   "details": {
-    "poster": "https://all.web.img.acsta.net/img/86/9d/869d05cc9f444c7973b344925daa1d61.jpg",
-    "synopsis": "\"Itllu Arjuna\" follows a mute man with exceptional skills who falls in love, proving that true feelings do not always need words.",
-    "runtime": 157,
-    "genres": [
-     "Action",
-     "Drama",
-     "Romance"
-    ],
-    "rating": "NR",
-    "cast": [
-     "Aniesh Reddy",
-     "Anaswara Rajan",
-     "Brahmaji"
-    ],
-    "directors": [
-     "Mahesh Uppala"
-    ],
-    "release": "2026-10-30"
-   },
-   "links": {},
-   "showtimes": {
-    "2026-11-17": {
-     "X0TUX": [
-      {
-       "time": "21:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/177d4886-f009-5261-a679-30fb785864c2"
-      }
-     ]
-    }
-   }
-  },
-  {
    "title": "Jimmy",
    "details": {
     "poster": "https://cms-assets.webediamovies.pro/production/275/5ff0f7b5019dfd81ab7891778d3c7b0f.jpg",
@@ -1538,85 +1331,12 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-11-17": {
-     "X0TUX": [
-      {
-       "time": "10:20",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/349000a9-7488-5348-a93a-5d37f73ec784"
-      },
-      {
-       "time": "13:20",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/77427e6c-027a-503b-96c4-65a95278c181"
-      },
-      {
-       "time": "16:20",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/90688919-dd4b-505d-9dc5-c1b4c28409ba"
-      },
-      {
-       "time": "19:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1b43a7ed-d613-54c2-b9ec-eb5f87aa0ef2"
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/cad1d60f-b5bc-58be-ac05-319bdfb21595"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "title": "La bola negra",
-   "details": {
-    "poster": "https://all.web.img.acsta.net/img/6a/20/6a20ea8810da65fcbfcdca3e2760d77d.jpg",
-    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi - popularly known as Los Javis - La Bola Negra follows three generations of men across pivotal moments in Spanish history, bound by pain, desire, and love. Carlos (Milo Quifes) longs to belong in a fractured Spain. Sebastián (Guitarricadelafuente) finds connection across enemy lines. And Alberto (Carlos González) uncovers a long-buried family secret - one that finally gives voice to truths the past tried to erase.",
-    "runtime": 160,
-    "genres": [
-     "Drama"
-    ],
-    "rating": "R",
-    "cast": [
-     "Guitarricadelafuente",
-     "Miguel Bernardeau",
-     "Carlos González",
-     "Milo Quifes",
-     "Penélope Cruz",
-     "Lola Dueñas"
-    ],
-    "directors": [
-     "Javier Calvo",
-     "Javier Ambrossi"
-    ],
-    "video": "https://m.boxoffice.media/mp4/392947_high.mp4",
-    "release": "2026-10-16"
-   },
-   "links": {},
-   "showtimes": {
-    "2026-11-17": {
+    "2026-11-24": {
      "X0TUX": [
       {
        "time": "10:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a3ed79c7-b1cf-5776-a332-4225ee06c4f5"
-      },
-      {
-       "time": "14:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6703cdec-4631-5adb-bd9b-1bacd41421c8"
-      },
-      {
-       "time": "18:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/59ee5004-cc6d-58fb-850d-6585e8cc7942"
-      },
-      {
-       "time": "21:45",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e19a2dea-ea76-582b-a943-b0202ba12303"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1a6e18e4-dd18-5b4b-abfa-c9a62800eaff"
       }
      ]
     }
@@ -1665,6 +1385,49 @@ window.MOVIE_DATA = {
    }
   },
   {
+   "title": "OM: Chapter 1 - Udhiram",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/2c/c8/2cc81076ae09f327bcd07ccd64ffc471.jpg",
+    "synopsis": "An emotional drama set in a gritty world ruled by lawbreakers and law-enforcers in close proximity where greed, power and poverty unleash cruelty, criminality, violence and bloodshed.",
+    "runtime": 178,
+    "genres": [
+     "Action",
+     "Drama",
+     "Thriller"
+    ],
+    "rating": "NR",
+    "cast": [
+     "Dhanush",
+     "Mammootty Muhammad Kutty",
+     "Indrans",
+     "Sreeleela",
+     "Sai Pallavi",
+     "Naseeruddin Shah"
+    ],
+    "directors": [
+     "Rajkumar Periasamy"
+    ],
+    "release": "2026-11-20"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-11-24": {
+     "X0TUX": [
+      {
+       "time": "18:10",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/48b377f4-4cb5-52c5-865a-72d6b01b18bb"
+      },
+      {
+       "time": "21:50",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c9d2ef07-5222-5f72-814b-11c083e5d2be"
+      }
+     ]
+    }
+   }
+  },
+  {
    "title": "Ramayana",
    "details": {
     "poster": "https://all.web.img.acsta.net/img/fd/db/fddbe19a9e54a9682a4a8a88bf9e2125.jpg",
@@ -1692,51 +1455,94 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-11-17": {
+    "2026-11-24": {
      "X0TUX": [
       {
        "time": "11:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/963f8683-4c4a-55d0-92d1-c7f9397bb6ff"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c00812f8-24a7-5110-84c8-0dc3d53de24e"
       },
       {
        "time": "16:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/430c6ce8-58ca-507b-b51d-729a41080528"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f98c9b65-ad3b-5eb8-81af-6c37bbaac57f"
       },
       {
        "time": "20:15",
-       "format": "3D",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5ca9c7fc-bdeb-5519-8bb4-64a71c7be37d"
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e468c180-500d-51e4-9e67-d9a6c27029c7"
       }
      ]
     }
    }
   },
   {
-   "title": "Street Fighter",
+   "title": "Spider-Man: \"Brand New\" Brand New Day",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/09/StreetFighterPLF-600x889.jpg",
-    "synopsis": "Set in 1993, estranged Street Fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) are thrown back into combat when the mysterious Chun-Li (Callina Liang) recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don’t, it’s GAME OVER!",
-    "runtime": 119,
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/11/Spider-ManBrandNew-600x900.jpg",
+    "synopsis": "It’s a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him — and the pressure of seeing his old friends move on without him — sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves – a powerful villain no one can even see. \n The world may have forgotten Peter Parker, but he hasn’t forgotten them.",
+    "runtime": 152,
     "genres": [
      "Action",
-     "Drama"
+     "Fantasy"
     ],
     "rating": "PG-13",
-    "youtube": "Xt4X4FvXk2A",
-    "release": "2026-10-16"
+    "youtube": "8TZMtslA3UY",
+    "release": "2026-12-04",
+    "cast": [
+     "Tom Holland",
+     "Zendaya",
+     "Sadie Sink",
+     "Jacob Batalon",
+     "Jon Bernthal",
+     "Florence Pugh"
+    ],
+    "directors": [
+     "Destin Daniel Cretton"
+    ]
    },
    "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/street-fighter/"
+    "3674": "https://www.emagine-entertainment.com/movies/spider-man-brand-new-brand-new-day/"
    },
    "showtimes": {
-    "2026-11-17": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "15:30",
+       "time": "13:10",
        "format": "",
        "ticket_url": null
+      },
+      {
+       "time": "14:45",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "18:10",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "21:30",
+       "format": "",
+       "ticket_url": null
+      }
+     ],
+     "X0TUX": [
+      {
+       "time": "12:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5bd0b1fc-a037-5302-867e-0915c3f7fb7d"
+      },
+      {
+       "time": "15:45",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/02c2de70-120a-5a61-828c-e450fd8f3b69"
+      },
+      {
+       "time": "19:15",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4fba7864-3e55-56e5-886a-9a914c6bf91e"
       }
      ]
     }
@@ -1745,17 +1551,15 @@ window.MOVIE_DATA = {
   {
    "title": "The Cat in the Hat",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/1106_M-NR_CatintheHat_PLF_Poster-600x889.jpg",
-    "synopsis": "Known for taking things too far, The Cat in the Hat has one chance to prove himself and cheer up two siblings (and their curmudgeonly goldfish) after a move, without making a mess. With his imagination, heart, some childhood dreams and a Thing or 3, the Cat aims to pull off the impossible.",
+    "poster": "https://all.web.img.acsta.net/img/fb/6c/fb6ca02fab410921fcb8a534e0ace4a6.jpg",
+    "synopsis": "Meet the Cat in the Hat you don’t know! In the wonderfully whimsical tradition of Dr. Seuss, “The Cat in the Hat,” voiced by Bill Hader, comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure where mischief, magic and mayhem reign supreme.",
     "runtime": 114,
     "genres": [
+     "Animation",
      "Adventure",
-     "Animated",
      "Comedy"
     ],
     "rating": "PG",
-    "youtube": "Vuv0kqGWjno",
-    "release": "2026-11-06",
     "cast": [
      "Bill Hader",
      "Xochitl Gomez",
@@ -1768,70 +1572,37 @@ window.MOVIE_DATA = {
      "Alessandro Carloni",
      "Erica Rivinoja"
     ],
-    "video": "https://m.boxoffice.media/mp4/358485_high.mp4"
+    "video": "https://m.boxoffice.media/mp4/358485_high.mp4",
+    "release": "2026-11-06"
    },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/the-cat-in-the-hat/"
-   },
+   "links": {},
    "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "13:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "13:50",
-       "format": "3D",
-       "ticket_url": null
-      },
-      {
-       "time": "16:30",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "19:15",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "21:20",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
+    "2026-11-24": {
      "X0TUX": [
       {
        "time": "10:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/56922ed6-fe4a-5ed1-a5bd-b971adcc558e"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/cb5eb458-97ea-5ac8-ab58-8314f2e4ad95"
       },
       {
        "time": "12:40",
-       "format": "3D",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8ba3a4cf-6a65-556e-a88e-5fd12cc236b7"
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/23df3364-0b7d-543c-8198-58b831c3b30a"
       },
       {
-       "time": "13:45",
+       "time": "15:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b3754bb8-e7b8-5964-94b8-2b3cb5d92e17"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/bf1333c3-1703-5ea7-adbe-2c37396b9d08"
       },
       {
-       "time": "16:30",
+       "time": "18:20",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ac5b610d-c744-5613-bd43-09e6477b95d1"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/291903d2-1938-50f0-8fe9-edf004e5cca1"
       },
       {
-       "time": "19:15",
+       "time": "21:10",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d66f25c4-7886-5ded-b1a8-557eaf073fc2"
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1469be6b-ed7b-5e72-b10b-e64055c5f7a0"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a55a2a60-ad64-5f51-af8a-6d643f592937"
       }
      ]
     }
@@ -1856,8 +1627,8 @@ window.MOVIE_DATA = {
      "Whitney Peak",
      "Mckenna Grace",
      "Jesse Plemons",
-     "Kelvin Harrison Jr.",
-     "Maya Hawke"
+     "Ralph Fiennes",
+     "Glenn Close"
     ],
     "directors": [
      "Francis Lawrence"
@@ -1896,8 +1667,18 @@ window.MOVIE_DATA = {
        "ticket_url": null
       },
       {
+       "time": "18:00",
+       "format": "Emx",
+       "ticket_url": null
+      },
+      {
        "time": "19:00",
        "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "19:45",
+       "format": "3D",
        "ticket_url": null
       },
       {
@@ -1908,6 +1689,11 @@ window.MOVIE_DATA = {
      ],
      "X0TUX": [
       {
+       "time": "10:30",
+       "format": "3D",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/cfbe1a2a-2b7c-5443-be1e-71e092605368"
+      },
+      {
        "time": "11:30",
        "format": "IMAX, Recliners",
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/159bd2d9-1e56-51aa-8db6-e7c3d7057885"
@@ -1916,6 +1702,16 @@ window.MOVIE_DATA = {
        "time": "12:00",
        "format": "",
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f94bbd60-8752-5089-bd86-92aa042e2459"
+      },
+      {
+       "time": "13:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/fd634aca-86a8-56b2-b1c6-002e5f5add80"
+      },
+      {
+       "time": "14:15",
+       "format": "3D",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1b15fd9d-60f4-52d0-a868-2b2aad57de3c"
       },
       {
        "time": "15:00",
@@ -1928,6 +1724,16 @@ window.MOVIE_DATA = {
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/10944bde-043b-58cb-8234-599e66576181"
       },
       {
+       "time": "16:30",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f3008d1b-bc12-58ba-80cf-5fee5bb90253"
+      },
+      {
+       "time": "18:00",
+       "format": "3D",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6c210751-0876-585c-a041-b9b2fcf4407f"
+      },
+      {
        "time": "18:30",
        "format": "IMAX, Recliners",
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9fb58004-4626-55dc-82e2-385001056f52"
@@ -1936,6 +1742,16 @@ window.MOVIE_DATA = {
        "time": "19:00",
        "format": "",
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f524c450-b8df-5961-9cf6-49d9d23cce27"
+      },
+      {
+       "time": "20:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/027848b0-c36e-5603-84ec-f10c4b172ca8"
+      },
+      {
+       "time": "21:30",
+       "format": "3D",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f7ad8327-6f19-559d-83a0-c9993d44d67c"
       },
       {
        "time": "22:00",
@@ -1971,6 +1787,50 @@ window.MOVIE_DATA = {
    }
   },
   {
+   "title": "The Polar Express",
+   "details": {
+    "poster": "https://cms-assets.webediamovies.pro/production/275/0d31fae5ac23f814ff42ba6315db23be.jpg",
+    "synopsis": "A young boy lies awake in his room one snowy Christmas Eve, excited and alert. Breathing silently. Hardly moving. Waiting. He's listening for a sound he's afraid that he might never hear--the ringing bells of Santa's sleigh. The time is five minutes to midnight. Suddenly, a thunderous roar startles the boy. Clearing the mist from his window he sees the most amazing sight--a gleaming black train rumbles to a stop right in front of his house, the steam from its powerful engine hissing through the night sky and the softly falling snowflakes. The boy rushes outside, clad only in his pajamas and slippers, and is met by the train's conductor who seems to be waiting just for him. \"Well, are you coming?\" the conductor inquires. \"Where?\" the boy asks. \"Why, to the North Pole--of course. This is the Polar Express!\" What unfolds is an adventure that follows a doubting young boy, who takes an extraordinary train ride to the North Pole; during this ride, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+    "runtime": 99,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Family"
+    ],
+    "rating": "G",
+    "cast": [
+     "Tom Hanks",
+     "Leslie Harter Zemeckis",
+     "Eddie Deezen",
+     "Nona Gaye",
+     "Josh Hutcherson",
+     "Michael Jeter"
+    ],
+    "directors": [
+     "Robert Zemeckis"
+    ],
+    "video": "https://m.boxoffice.media/mp4/42160_high.mp4",
+    "release": "2004-11-10"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-12-15": {
+     "X0TUX": [
+      {
+       "time": "13:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f93042bc-e253-5ee1-940a-42cce87ccddd"
+      },
+      {
+       "time": "18:45",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d0fe5c05-99fd-5c1d-bd3c-d893de00cc8d"
+      }
+     ]
+    }
+   }
+  },
+  {
    "title": "Violent Night 2",
    "details": {
     "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/ViolentNight2-600x750.jpg",
@@ -1986,10 +1846,10 @@ window.MOVIE_DATA = {
     "cast": [
      "David Harbour",
      "Kristen Bell",
-     "Daniela Melchior",
      "Jared Harris",
      "Joe Pantoliano",
-     "Maxwell Jacob Friedman"
+     "Maxwell Jacob Friedman",
+     "Daniela Melchior"
     ],
     "directors": [
      "Tommy Wirkola"
@@ -2054,69 +1914,15 @@ window.MOVIE_DATA = {
    }
   },
   {
-   "title": "Wicker",
-   "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/09/wicker-poster-2-600x889.jpg",
-    "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbors, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-    "runtime": 105,
-    "genres": [
-     "Comedy",
-     "Drama",
-     "Fantasy"
-    ],
-    "rating": "R",
-    "youtube": "HP0BWBWn14I",
-    "release": "2026-10-23",
-    "cast": [
-     "Olivia Colman",
-     "Alexander Skarsgård",
-     "Peter Dinklage",
-     "Elizabeth Debicki",
-     "Marli Siu",
-     "Nabhaan Rizwan"
-    ],
-    "directors": [
-     "Alex Huston Fischer",
-     "Eleanor Wilson"
-    ],
-    "video": "https://m.boxoffice.media/mp4/366837_high.mp4"
-   },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/wicker-2/"
-   },
-   "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "21:40",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
-     "X0TUX": [
-      {
-       "time": "15:20",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/bfa3c591-dd29-537b-a84e-2f90210cd5db"
-      }
-     ]
-    }
-   }
-  },
-  {
    "title": "Wild Horse Nine",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/WildHorseNine-600x889.jpg",
-    "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Amongst the Island’s iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris’s newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.",
-    "runtime": 116,
+    "poster": "https://all.web.img.acsta.net/img/6e/05/6e05c2902d1b4a60de0bab2b2e1b116c.jpg",
+    "synopsis": "“John Malkovich and Sam Rockwell are simply superb” (Deadline) as CIA agents facing a trust-testing mission from Santiago to Easter Island ahead of the 1973 coup in Chile. “See it with an audience… Wild Horse Nine is laugh out loud funny, brilliant and moving” (Variety).",
+    "runtime": 118,
     "genres": [
-     "Action",
-     "Comedy",
-     "Crime"
+     "Thriller"
     ],
     "rating": "R",
-    "youtube": "Haw_sznA5aQ",
-    "release": "2026-11-06",
     "cast": [
      "Sam Rockwell",
      "John Malkovich",
@@ -2128,13 +1934,141 @@ window.MOVIE_DATA = {
     "directors": [
      "Martin McDonagh"
     ],
-    "video": "https://m.boxoffice.media/mp4/367290_high.mp4"
+    "video": "https://m.boxoffice.media/mp4/367290_high.mp4",
+    "release": "2026-11-06"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-11-24": {
+     "X0TUX": [
+      {
+       "time": "11:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9e8b842c-40f7-5706-8212-6de340a13b82"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "Wildwood",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/28/8a/288ac3c11be06daf62b03233b49aa2b8.jpg",
+    "synopsis": "After her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness—an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood’s fragile future, she will have to risk everything. From Oscar®-nominated and BAFTA®-winning LAIKA, Wildwood is a sweeping adventure about love, sacrifice, and the magic that reveals itself when we dare to look beyond the familiar.",
+    "runtime": 131,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Family"
+    ],
+    "rating": "PG-13",
+    "cast": [
+     "Peyton Elizabeth Lee",
+     "Jacob Tremblay",
+     "Mahershala Ali",
+     "Carey Mulligan",
+     "Awkwafina",
+     "Angela Bassett"
+    ],
+    "directors": [
+     "Travis Knight"
+    ],
+    "video": "https://m.boxoffice.media/mp4/371059_high.mp4",
+    "release": "2026-10-23"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-11-24": {
+     "X0TUX": [
+      {
+       "time": "10:45",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/67f085ee-243f-5f7d-ab64-d3ff03543eaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "You Can See Everything",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/83/5c/835ccabe38aa8400bf5328729ee4c848.jpg",
+    "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to  document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes YOU CAN SEE EVERYTHING.",
+    "runtime": 174,
+    "genres": [
+     "Documentary"
+    ],
+    "rating": "R",
+    "cast": [
+     "Elizabeth Holmes (II)",
+     "Nathan Fielder",
+     "Lance Oppenheim",
+     "Gary Wilmes",
+     "Phillip Andre Botello",
+     "Christopher Abbott"
+    ],
+    "directors": [
+     "Nathan Fielder",
+     "Lance Oppenheim"
+    ],
+    "video": "https://m.boxoffice.media/mp4/425170_high.mp4",
+    "release": "2026-10-16"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-11-24": {
+     "X0TUX": [
+      {
+       "time": "12:50",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/87171964-2a9f-5db1-afad-b1b1aa20ea79"
+      },
+      {
+       "time": "16:30",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a853538b-b6af-50f6-84f9-b9c34a31d1ca"
+      },
+      {
+       "time": "20:15",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/7ba785fc-65ee-5721-897c-d5b830ee6eb8"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "details": {
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/zero-a-d-the-birth-of-christ-poster.jpg",
+    "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod’s terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
+    "runtime": 115,
+    "genres": [
+     "Drama",
+     "Thriller"
+    ],
+    "rating": "PG-13",
+    "youtube": "JpZ7y72u-c8",
+    "release": "2026-12-11",
+    "cast": [
+     "Deva Cassel",
+     "Sam Worthington",
+     "Ben Mendelsohn",
+     "Gael García Bernal",
+     "Jamie Ward",
+     "Jim Caviezel"
+    ],
+    "directors": [
+     "Alejandro Monteverde"
+    ],
+    "video": "https://m.boxoffice.media/mp4/380002_high.mp4"
    },
    "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/wild-horse-nine/"
+    "3674": "https://www.emagine-entertainment.com/movies/zero-a-d-the-birth-of-christ/"
    },
    "showtimes": {
-    "2026-11-17": {
+    "2026-12-15": {
      "3674": [
       {
        "time": "13:00",
@@ -2152,189 +2086,36 @@ window.MOVIE_DATA = {
        "ticket_url": null
       },
       {
-       "time": "21:25",
+       "time": "21:15",
        "format": "",
        "ticket_url": null
       }
      ],
      "X0TUX": [
       {
-       "time": "10:10",
+       "time": "10:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6e18e73e-7a0c-5b23-bdfb-7d021eaa92c3"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6536a7d9-ccf3-5664-ae9a-539c3154d294"
       },
       {
-       "time": "13:00",
+       "time": "13:05",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/fb3dac7e-6f7b-59fd-9125-c3ff194e99d2"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d83c087c-2ebc-522f-9265-c99ab2a23f8f"
       },
       {
-       "time": "15:50",
+       "time": "15:55",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1107eff4-8c9a-5e8c-9fc0-3cd738be15e9"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/7c0159f0-53b2-5a16-9b3c-eb6de0e3fbdc"
       },
       {
        "time": "18:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e1a50c70-5c87-5dbb-934e-3dc90be375c1"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/10bdff70-5658-50c2-9e8d-7baffc795385"
       },
       {
        "time": "21:40",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e199bfd5-ab1d-5cf0-95ca-d9ee2c03b2ed"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "title": "Wildwood",
-   "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/09/Wildwood-533x948.jpg",
-    "synopsis": "After her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness– an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood’s fragile future, she will have to risk everything. From Oscar-nominated and BAFTA-winning LAIKA, Wildwood is a sweeping adventure about love, sacrifice, and the magic that reveals itself when we dare to look beyond the familiar.",
-    "runtime": 132,
-    "genres": [
-     "Adventure",
-     "Animated",
-     "Drama"
-    ],
-    "rating": "PG-13",
-    "youtube": "UbDZy8VvA6s",
-    "release": "2026-10-23",
-    "cast": [
-     "Peyton Elizabeth Lee",
-     "Jacob Tremblay",
-     "Mahershala Ali",
-     "Carey Mulligan",
-     "Awkwafina",
-     "Angela Bassett"
-    ],
-    "directors": [
-     "Travis Knight"
-    ],
-    "video": "https://m.boxoffice.media/mp4/371059_high.mp4"
-   },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/wildwood/"
-   },
-   "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "13:05",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "16:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "18:10",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "21:10",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
-     "X0TUX": [
-      {
-       "time": "11:45",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d22c0dcd-ff33-517c-9382-599d5b6dd569"
-      },
-      {
-       "time": "15:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8de4822d-9357-53ff-b3b0-e0d2651cc7e4"
-      },
-      {
-       "time": "18:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9d04f65a-8d32-5ec6-8552-62b7ecfabf6a"
-      },
-      {
-       "time": "21:25",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/343ecc3d-a44a-553d-996c-48ae7a8fda03"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "title": "You Can See Everything",
-   "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/09/YouCanSeeEverything2.jpg",
-    "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-    "runtime": 175,
-    "genres": [
-     "Biography",
-     "Documentary"
-    ],
-    "rating": "R",
-    "youtube": "HvW_N5p1q44",
-    "release": "2026-10-16",
-    "cast": [
-     "Elizabeth Holmes (II)",
-     "Nathan Fielder",
-     "Lance Oppenheim",
-     "Gary Wilmes",
-     "Phillip Andre Botello",
-     "Christopher Abbott"
-    ],
-    "directors": [
-     "Nathan Fielder",
-     "Lance Oppenheim"
-    ],
-    "video": "https://m.boxoffice.media/mp4/425170_high.mp4"
-   },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/you-can-see-everything/"
-   },
-   "showtimes": {
-    "2026-11-17": {
-     "3674": [
-      {
-       "time": "13:15",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "17:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "19:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "20:45",
-       "format": "",
-       "ticket_url": null
-      }
-     ],
-     "X0TUX": [
-      {
-       "time": "11:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/11c3c2f8-5a56-5417-8463-9c1e4228d505"
-      },
-      {
-       "time": "15:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/db131235-f3a5-5874-b908-a59238a10916"
-      },
-      {
-       "time": "19:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/354346a5-f32a-5122-a79c-9224ddbecdcd"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d4aa8aec-4987-52d1-b3ab-c22999ab2849"
       }
      ]
     }
