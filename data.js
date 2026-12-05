@@ -1,11 +1,11 @@
 window.MOVIE_DATA = {
- "generated_at": "2026-11-27T20:14",
+ "generated_at": "2026-12-04T20:01",
  "earliest": "18:15",
  "tuesdays": [
-  "2026-12-01",
   "2026-12-08",
   "2026-12-15",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-29"
  ],
  "theaters": [
   {
@@ -214,7 +214,7 @@ window.MOVIE_DATA = {
       {
        "time": "12:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/eb8e9ff9-f7e9-56c0-b2ab-51fbf5736019"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/71c70870-d5d4-575b-bad9-b31532495301"
       },
       {
        "time": "13:00",
@@ -234,7 +234,7 @@ window.MOVIE_DATA = {
       {
        "time": "15:40",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/97419069-883c-5b34-a606-3204778ac020"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/3704550c-70fc-5c5f-a41e-40ead39270e5"
       },
       {
        "time": "16:40",
@@ -254,7 +254,7 @@ window.MOVIE_DATA = {
       {
        "time": "19:20",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/aec96036-8e05-555b-bf88-18945a7b2bfa"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/34eeacf7-7cd4-5d34-bdf0-d3dfb7ce9bf5"
       },
       {
        "time": "20:20",
@@ -272,13 +272,99 @@ window.MOVIE_DATA = {
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/324f6bdc-98d1-5ac0-b01e-8ad939977009"
       }
      ]
+    },
+    "2026-12-29": {
+     "3674": [
+      {
+       "time": "10:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "11:30",
+       "format": "3D",
+       "ticket_url": null
+      },
+      {
+       "time": "12:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "14:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "15:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "16:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "17:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "18:30",
+       "format": "3D",
+       "ticket_url": null
+      },
+      {
+       "time": "19:00",
+       "format": "Emx",
+       "ticket_url": null
+      },
+      {
+       "time": "19:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "21:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "22:00",
+       "format": "",
+       "ticket_url": null
+      }
+     ],
+     "X0TUX": [
+      {
+       "time": "11:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/28cdeec9-14bb-538d-8e19-3ef802034be7"
+      },
+      {
+       "time": "15:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d7f4e237-4c15-56c4-bb77-a89ff1dc3f7b"
+      },
+      {
+       "time": "18:40",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8de3f7e0-eb86-591f-b21e-24053ef1f7ef"
+      },
+      {
+       "time": "22:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/45fc4106-85b2-5017-a451-0921120d4834"
+      }
+     ]
     }
    }
   },
   {
    "title": "Behemoth!",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/11/behemoth-poster.jpg",
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/11/Behemoth-600x900.jpg",
     "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. \n Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
     "runtime": 127,
     "genres": [
@@ -292,8 +378,8 @@ window.MOVIE_DATA = {
      "Will Arnett",
      "Eva Victor",
      "Olivia Wilde",
-     "Hank Azaria",
-     "Alexa Swinton"
+     "Kaya Ralls",
+     "Hank Azaria"
     ],
     "directors": [
      "Tony Gilroy"
@@ -386,54 +472,19 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/club-kid/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "15:45",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "18:30",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "21:25",
+       "time": "20:00",
        "format": "",
        "ticket_url": null
       }
      ],
      "X0TUX": [
       {
-       "time": "10:00",
+       "time": "21:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ca1a1c4b-347f-5813-b844-c479c7372a4c"
-      },
-      {
-       "time": "13:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/97f055d9-1101-52ac-831a-f4b63bcb2262"
-      },
-      {
-       "time": "16:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1f256cdc-d91b-5bde-b223-5f5fea7ff56a"
-      },
-      {
-       "time": "19:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/63596163-7382-5f5f-8b14-f428c4a5e721"
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2d6c9be8-d720-5be9-8977-a5ec3f55f7cd"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e1dfaea6-e4f4-553d-a1b4-9da88bc18027"
       }
      ]
     }
@@ -470,47 +521,32 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "X0TUX": [
       {
-       "time": "11:00",
+       "time": "10:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6b10588c-4de5-59ca-9983-5e4616edf2b6"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/fa9c633e-5dcc-5d35-bc5e-8bb247a52883"
       },
       {
-       "time": "12:00",
+       "time": "13:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/71e04fcd-fbef-5859-9bbe-e93f1ce7c438"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c69a3805-c26e-53dc-8272-86d733bcac23"
       },
       {
-       "time": "13:45",
-       "format": "3D",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/cfcf3176-a9ae-52c8-b523-da93b06fc2a8"
+       "time": "15:45",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/0a715fce-2081-5dec-a24a-16f069f4f267"
       },
       {
-       "time": "14:45",
+       "time": "18:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/95bbd462-a30f-55fc-b296-619f0dd82077"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2af3d8c6-511d-53c6-97d1-1204553dd267"
       },
       {
-       "time": "16:30",
+       "time": "21:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/0d097a39-2909-57ec-9788-cffec0fffb47"
-      },
-      {
-       "time": "17:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/7eaf8f7f-9955-50e2-8eb7-85f6897f940a"
-      },
-      {
-       "time": "19:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/439b6b3d-4885-5356-bb5c-a2f38311e6d6"
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/613671dc-130e-5f41-89c1-57c2a4c97244"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/baf5d832-9239-54cf-8d50-ab40316a48f7"
       }
      ]
     }
@@ -541,6 +577,11 @@ window.MOVIE_DATA = {
    "showtimes": {
     "2026-12-08": {
      "X0TUX": [
+      {
+       "time": "10:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/43dec283-7617-5394-be96-157d257679a2"
+      },
       {
        "time": "13:00",
        "format": "",
@@ -655,6 +696,30 @@ window.MOVIE_DATA = {
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4c6e1c1e-863b-5131-9e87-ea8b5ee85e5b"
       }
      ]
+    },
+    "2026-12-29": {
+     "X0TUX": [
+      {
+       "time": "12:05",
+       "format": "IMAX, Recliners",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5596614e-eef5-51e7-a3bc-f0b0c216b55f"
+      },
+      {
+       "time": "15:30",
+       "format": "IMAX, Recliners",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/320e3d8f-76c9-58f8-ade9-57e0eab77cdb"
+      },
+      {
+       "time": "18:55",
+       "format": "IMAX, Recliners",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/3883a870-ff97-53ea-905b-b335a60397a3"
+      },
+      {
+       "time": "22:15",
+       "format": "IMAX, Recliners",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ded4cfd4-5609-5c93-b621-92f6bc91d51c"
+      }
+     ]
     }
    }
   },
@@ -761,25 +826,25 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/ebenezer-2/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:30",
+       "time": "13:00",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "16:15",
+       "time": "15:45",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "19:00",
+       "time": "18:20",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "21:40",
+       "time": "21:05",
        "format": "",
        "ticket_url": null
       }
@@ -788,81 +853,65 @@ window.MOVIE_DATA = {
       {
        "time": "10:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8f240bde-64bc-5d62-b339-9992c4f1b5fb"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b43fd855-d348-534d-9445-9b8eca412c10"
       },
       {
        "time": "13:40",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2d3e61a3-986a-54ec-963c-f5184c58c4e7"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1caba499-907b-55e4-8b8c-a6522d932939"
       },
       {
        "time": "16:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/344c7e70-6360-507b-807b-437b53e9ef04"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/eb5a5c98-0fc2-5fc1-8153-7ed807a607b3"
       },
       {
        "time": "19:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d83c4331-667b-5851-ae2c-9c315eafb05a"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2ca75c4d-0f8c-5749-8840-3e1af42f3362"
       },
       {
        "time": "22:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ec61270b-c2e3-5123-8726-30f6a760caab"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/270a578c-a8e4-5319-9634-c1dbfbb061ef"
       }
      ]
     }
    }
   },
   {
-   "title": "Elf",
+   "title": "Eetha",
    "details": {
-    "poster": "https://cms-assets.webediamovies.pro/production/275/d1dbcf0e98634daea2f43ac2f3a4c44e.jpg",
-    "synopsis": "As a baby, Buddy crawls into Santa's toy bag and is whisked off to the North Pole, where he is raised as an elf. A misfit who grows to be three times the size of his elf family, Buddy ultimately heads to his birthplace of New York City to seek out his roots. Unfortunately, they turn out to be a \"Scrooge\"-like father and a cynical ten-year-old stepbrother who doesn't believe in Santa. Worst of all, everyone seems to have forgotten the true meaning of Christmas. But using his simple elf ways, Buddy sets out to single-handedly win over his family and save Christmas in New York, hoping to at last find his true place in the world.",
-    "runtime": 97,
+    "poster": "https://all.web.img.acsta.net/img/e5/e6/e5e6da43ac77e42dea0ccfc71553214a.jpg",
+    "synopsis": "Eetha, inspired by incredible true events, is the extraordinary story of a woman who rises against all odds to become the queen of Lavani. Spanning four decades of love, betrayal, heartbreak, and resilience, it is a powerful journey of ambition and an unbreakable spirit as she reclaims her destiny through the power of her dance.",
+    "runtime": 169,
     "genres": [
-     "Comedy",
-     "Fantasy",
-     "Family"
+     "Drama",
+     "Music",
+     "Biopic"
     ],
-    "rating": "PG",
+    "rating": "NR",
     "cast": [
-     "Will Ferrell",
-     "James Caan",
-     "Zooey Deschanel",
-     "Bob Newhart",
-     "Edward Asner",
-     "Mary Steenburgen"
+     "Shraddha Kapoor",
+     "Randeep Hooda",
+     "Anant Joshi",
+     "Nana Patekar",
+     "Mohammed Zeeshan Ayyub",
+     "Siddarth Jadhav"
     ],
     "directors": [
-     "Jon Favreau"
+     "Laxman Utekar"
     ],
-    "video": "https://m.boxoffice.media/mp4/39816_high.mp4",
-    "release": "2003-11-07"
+    "release": "2026-12-04"
    },
    "links": {},
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "X0TUX": [
       {
-       "time": "10:15",
+       "time": "14:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/afd1dafd-0c24-5a00-ace2-c7080a107eca"
-      },
-      {
-       "time": "13:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/74fb8ec2-9e95-56d4-86c5-2931ef831c17"
-      },
-      {
-       "time": "15:40",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9b7b4250-71ff-50ec-b363-47626033f2fb"
-      },
-      {
-       "time": "18:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/dcdeebc2-752d-5d31-bc92-443abfdc581d"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8f541164-b907-574a-89d7-b2ca54ee916c"
       }
      ]
     }
@@ -873,7 +922,7 @@ window.MOVIE_DATA = {
    "details": {
     "poster": "https://all.web.img.acsta.net/img/2b/b0/2bb0c090d2724a5f20dae49612fa4e19.jpg",
     "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
-    "runtime": 111,
+    "runtime": 112,
     "genres": [
      "Biopic",
      "Drama"
@@ -895,32 +944,32 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "X0TUX": [
       {
-       "time": "11:00",
+       "time": "10:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/34ff3637-795e-5aeb-9c47-5844023698d7"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1885b2bc-ca89-562a-9450-abd2b63b30ee"
       },
       {
-       "time": "13:40",
+       "time": "13:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9b0e2b83-2d32-5716-bfef-fa273077b1dc"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9582e0b1-6a2f-55d1-a130-20b450f1cdc3"
       },
       {
-       "time": "16:20",
+       "time": "16:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/3f539994-f263-541e-a58f-8e5cdab72224"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6319828c-4e15-5419-ba12-f0286304e8ac"
       },
       {
        "time": "19:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/542f92f6-52aa-5240-a359-0fed1d44cf83"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1693aed0-83e7-5970-a450-43992c3ad95c"
       },
       {
-       "time": "21:40",
+       "time": "21:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/dc5afc18-2f06-5b22-9baa-f9ec4a39ee73"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/7fa58802-bb3d-5f23-968b-250894748d7c"
       }
      ]
     }
@@ -955,20 +1004,15 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/focker-in-law/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:20",
+       "time": "13:50",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "16:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "17:30",
+       "time": "16:15",
        "format": "",
        "ticket_url": null
       },
@@ -978,101 +1022,70 @@ window.MOVIE_DATA = {
        "ticket_url": null
       },
       {
-       "time": "20:00",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "21:15",
+       "time": "21:20",
        "format": "",
        "ticket_url": null
       }
      ],
      "X0TUX": [
       {
-       "time": "10:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9cbc2871-8a93-502e-8c62-09d9bda714b0"
-      },
-      {
        "time": "11:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/fd962053-022d-52a5-bcec-fb5f86b21abd"
-      },
-      {
-       "time": "12:40",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/f87cbcd6-51b7-56a7-a38a-46840db17f5e"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/64fe601c-5266-5038-a07a-e27d79252043"
       },
       {
        "time": "13:40",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b0ed9e21-3118-56e4-9f95-51862e9924e1"
-      },
-      {
-       "time": "15:20",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6ff03f79-1042-56b8-9116-ec5edbd1ccc0"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b0332d0b-8548-5503-87dc-a738a7a914a0"
       },
       {
        "time": "16:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/7ff69b72-0d53-5192-91e6-e7c777be6a08"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/28a7e108-37e1-58d9-91a0-2ce2c7776499"
       },
       {
-       "time": "18:00",
+       "time": "19:10",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/ee7b7028-dd2c-56e9-8769-b5e42df92d65"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1023694a-2b1d-5f70-b6eb-2026c9f38d0b"
       },
       {
-       "time": "19:00",
+       "time": "21:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/237aaaa7-94e0-5341-8828-be311dc90329"
-      },
-      {
-       "time": "21:40",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d0b7ba00-7a36-595f-9b3b-c72c8a03a1bb"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/24692955-2463-5978-8442-3c5f7ff746fc"
       }
      ]
     }
    }
   },
   {
-   "title": "Godzilla Minus Zero",
+   "title": "George Michael: The Faith Tour",
    "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/10/GMZ_NoImax-600x889.jpg",
-    "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. \n Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. \n There is no third time. Everything ends here.",
-    "runtime": 135,
+    "poster": "https://all.web.img.acsta.net/img/2b/5e/2b5e229f6ee19da01175160daab63da2.jpg",
+    "synopsis": "An electric concert film featuring recently rediscovered, never-before-seen footage of the global superstar at the Palais Omnisports de Paris-Bercy during the European leg of the Faith Tour in 1988. A triumph in archival filmmaking, George Michael: The Faith Tour transforms footage assembled from a 14-camera shoot captured on 35mm film over two nights, into an extraordinary cinematic event and audio experience.",
+    "runtime": 114,
     "genres": [
-     "Action",
-     "Drama",
-     "Horror"
+     "Concert",
+     "Documentary",
+     "Music"
     ],
-    "rating": "R",
-    "youtube": "Xmy-Z3dHMd8",
-    "release": "2026-11-06"
+    "cast": [
+     "George Michael"
+    ],
+    "directors": [
+     "Andy Morahan",
+     "David Austin"
+    ],
+    "video": "https://m.boxoffice.media/mp4/413488_high.mp4",
+    "release": "2026-12-11"
    },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/godzilla-minus-zero/"
-   },
+   "links": {},
    "showtimes": {
-    "2026-12-01": {
-     "3674": [
+    "2026-12-15": {
+     "X0TUX": [
       {
-       "time": "13:05",
-       "format": "JapanSub",
-       "ticket_url": null
-      },
-      {
-       "time": "14:15",
-       "format": "JapanSub",
-       "ticket_url": null
-      },
-      {
-       "time": "17:15",
-       "format": "JapanSub",
-       "ticket_url": null
+       "time": "19:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/31275306-23c6-53cf-ba70-fb7a9571570d"
       }
      ]
     }
@@ -1109,25 +1122,25 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/hershey/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:00",
+       "time": "13:40",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "15:45",
+       "time": "16:15",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "18:30",
+       "time": "18:50",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "21:10",
+       "time": "21:25",
        "format": "",
        "ticket_url": null
       }
@@ -1136,27 +1149,12 @@ window.MOVIE_DATA = {
       {
        "time": "10:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/154059e1-943c-545b-bb66-0ec1a7e66681"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4e7b452b-4ebb-5f00-bebd-b4ce70d5e5e2"
       },
       {
-       "time": "13:15",
+       "time": "13:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8f61d8b2-4788-51c8-8255-e60531927b84"
-      },
-      {
-       "time": "16:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4d967c6a-1b90-57c5-acf7-e8917ffc6310"
-      },
-      {
-       "time": "18:45",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/da66b837-7ef2-5403-aa26-4735c0711dad"
-      },
-      {
-       "time": "21:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8bb69312-3733-5b13-ae0e-593b63ad07cd"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/73ae3d1c-5b92-5b33-962d-67211c8541e5"
       }
      ]
     }
@@ -1181,31 +1179,26 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/hexed/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:00",
+       "time": "13:30",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "13:40",
-       "format": "3D",
-       "ticket_url": null
-      },
-      {
-       "time": "16:15",
+       "time": "16:00",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "18:50",
+       "time": "18:30",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "21:20",
-       "format": "3D",
+       "time": "21:10",
+       "format": "",
        "ticket_url": null
       }
      ]
@@ -1243,10 +1236,10 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/i-play-rocky/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:10",
+       "time": "13:05",
        "format": "",
        "ticket_url": null
       },
@@ -1256,7 +1249,7 @@ window.MOVIE_DATA = {
        "ticket_url": null
       },
       {
-       "time": "18:45",
+       "time": "19:00",
        "format": "",
        "ticket_url": null
       },
@@ -1270,27 +1263,27 @@ window.MOVIE_DATA = {
       {
        "time": "10:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1829cdbd-1872-5eae-88a9-dc8f3b76d002"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9c2305b5-1a01-59c1-b0e5-477949d3b8fb"
       },
       {
        "time": "13:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9f790f03-f378-51bb-8af4-34a82b70b94f"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e1c51847-e442-51b0-bfc9-ff7cc0baf7f9"
       },
       {
        "time": "16:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/cc25b99f-6a25-548b-976e-a6481c4911bd"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/abaf0133-4543-5be8-b355-5527cb71ab5a"
       },
       {
        "time": "19:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b78f1807-ef3f-5d32-a1d8-587cc3ca6c7f"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9398f0d5-c16e-5457-abec-142bcfab29d4"
       },
       {
        "time": "22:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/206fbb18-c3b0-5daf-9e28-b332e4fcd3ba"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/256f9269-4abb-5243-a559-0adcccdf0a4a"
       }
      ]
     }
@@ -1324,6 +1317,185 @@ window.MOVIE_DATA = {
    }
   },
   {
+   "title": "Josephine",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/1f/1a/1f1a24a47a4ab53351f2603d4417553c.jpg",
+    "synopsis": "JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.",
+    "runtime": 120,
+    "genres": [
+     "Drama"
+    ],
+    "rating": "R",
+    "cast": [
+     "Mason Lily Reeves",
+     "Channing Tatum",
+     "Gemma Chan",
+     "Philip Ettinger",
+     "Syra McCarthy",
+     "Eleanore Pienta"
+    ],
+    "directors": [
+     "Beth de Araújo"
+    ],
+    "video": "https://m.boxoffice.media/mp4/373739_high.mp4",
+    "release": "2026-11-20"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-12-08": {
+     "X0TUX": [
+      {
+       "time": "12:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c1929a81-ff11-5a7e-997a-d50eb6375992"
+      },
+      {
+       "time": "15:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/feac66d9-7ef5-5eb5-870f-4c17e27825e5"
+      },
+      {
+       "time": "18:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e07e1825-bc22-575c-8050-967464a2d652"
+      },
+      {
+       "time": "21:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8a9ddb95-3fe6-55d4-9322-7ad90db436c3"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "Jumanji: Open World",
+   "details": {
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/11/Jumanji3-600x900.jpg",
+    "synopsis": "This Christmas, Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan are reunited in Jumanji: Open World, the hilarious final installment of the globally beloved action-adventure trilogy. Our heroes have escaped the perilous jungles of Jumanji before, but this time Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "runtime": 121,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "rating": "PG-13",
+    "youtube": "zhApeaHMvfs",
+    "release": "2026-12-25",
+    "cast": [
+     "Dwayne Johnson",
+     "Jack Black",
+     "Karen Gillan",
+     "Madison Iseman",
+     "Kevin Hart",
+     "Alex Wolff"
+    ],
+    "directors": [
+     "Jake Kasdan"
+    ],
+    "video": "https://m.boxoffice.media/mp4/378863_high.mp4"
+   },
+   "links": {
+    "3674": "https://www.emagine-entertainment.com/movies/jumanji-open-world/"
+   },
+   "showtimes": {
+    "2026-12-29": {
+     "3674": [
+      {
+       "time": "10:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "13:15",
+       "format": "3D",
+       "ticket_url": null
+      },
+      {
+       "time": "16:15",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "19:15",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "22:15",
+       "format": "",
+       "ticket_url": null
+      }
+     ],
+     "X0TUX": [
+      {
+       "time": "10:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/3590bada-d191-5c12-9e2c-28a9e896162b"
+      },
+      {
+       "time": "13:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2f461970-d224-5186-84fd-bdf3d6cc687b"
+      },
+      {
+       "time": "16:00",
+       "format": "3D",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d552073a-5be4-5dcf-a9f5-8a66d8d7282b"
+      },
+      {
+       "time": "19:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a8e4e63d-e5ff-5091-89fb-18d5cf51ce9c"
+      },
+      {
+       "time": "22:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/dd62bf15-0b26-5be2-9014-563ddff1da61"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "November 1963",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/f3/68/f368867c681b330e6e13842de2035929.jpg",
+    "synopsis": "Based on a true story, November 1963, directed by Academy Award®-winning filmmaker Roland Joffé and written by Nicolas Celozzi, the nephew of Chicago crime boss Sam Giancana, takes audiences inside the 48 hours surrounding the assassination of President John F. Kennedy and into the dark world of organized crime that may have been closer to the center of the story than history has revealed.\n\nStarring John Travolta, Robert Carlyle, Dermot Mulroney, Mandy Patinkin and Jefferson White, the film draws on first-hand accounts and insights from the family of Chicago crime boss Sam Giancana, and explores the alleged deal between Joe Kennedy and the Chicago Outfit that helped put JFK in the White House and the deadly betrayal that followed.\n\nWith a secret plan, a second shooter waiting in the shadows, and a “patsy” positioned to take the fall, November 1963 reveals a side of the JFK assassination rarely seen before.\n\nOne president. Two shooters. One conspiracy that changed history.",
+    "runtime": 120,
+    "genres": [
+     "Thriller",
+     "Drama",
+     "Historical"
+    ],
+    "rating": "R",
+    "cast": [
+     "John Travolta",
+     "Mandy Patinkin",
+     "Dermot Mulroney",
+     "Jefferson White",
+     "Robert Carlyle"
+    ],
+    "directors": [
+     "Roland Joffé"
+    ],
+    "video": "https://m.boxoffice.media/mp4/386447_high.mp4",
+    "release": "2026-12-04"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-12-08": {
+     "X0TUX": [
+      {
+       "time": "21:45",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9f56eae1-bc27-5882-aad7-b26934c3e7e1"
+      }
+     ]
+    }
+   }
+  },
+  {
    "title": "Paper Tiger",
    "details": {
     "poster": "https://all.web.img.acsta.net/img/b9/08/b908f6199a2341e1130cb2c5f2b0d3dc.jpg",
@@ -1351,71 +1523,17 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "X0TUX": [
       {
-       "time": "12:00",
+       "time": "11:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2d120761-dc79-5a4b-8e8b-6f0762a01585"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b71af239-b544-5558-8e1c-f1f4389bb304"
       },
       {
-       "time": "15:00",
+       "time": "18:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/05cf625a-8e1c-52d7-9d54-394231d64ca5"
-      },
-      {
-       "time": "21:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/0a9ff1b5-c66c-54f1-a8e8-7bf352d4ea54"
-      },
-      {
-       "time": "22:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/46ce6bb1-59f3-5c69-8d21-ec3131bc6dc1"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "title": "Ramayana",
-   "details": {
-    "poster": "https://all.web.img.acsta.net/img/fd/db/fddbe19a9e54a9682a4a8a88bf9e2125.jpg",
-    "synopsis": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi. “Ramayana” is created for Indian audiences, honoring regional cinematic traditions and giving the story's emotional, dramatic, and musical beats the expansive breathing room the home market loves.",
-    "runtime": 195,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Fantasy"
-    ],
-    "rating": "PG-13",
-    "cast": [
-     "Ranbir Kapoor",
-     "Sai Pallavi",
-     "Yash",
-     "Ravi Dubey",
-     "Sunny Deol",
-     "Arun Govil"
-    ],
-    "directors": [
-     "Nitesh Tiwari"
-    ],
-    "video": "https://m.boxoffice.media/mp4/395593_high.mp4",
-    "release": "2026-11-05"
-   },
-   "links": {},
-   "showtimes": {
-    "2026-12-01": {
-     "X0TUX": [
-      {
-       "time": "20:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b9347a29-8085-5ba7-90cc-d7a9da0c963a"
-      },
-      {
-       "time": "21:15",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/95f158c0-b373-5885-8b56-e69fbf1249e0"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/00025f14-8c8b-5922-b699-437692431b6e"
       }
      ]
     }
@@ -1468,7 +1586,7 @@ window.MOVIE_DATA = {
        "ticket_url": null
       },
       {
-       "time": "21:30",
+       "time": "21:25",
        "format": "",
        "ticket_url": null
       }
@@ -1488,6 +1606,145 @@ window.MOVIE_DATA = {
        "time": "19:15",
        "format": "",
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4fba7864-3e55-56e5-886a-9a914c6bf91e"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "details": {
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/11/AngryBirds3-600x888.jpg",
+    "synopsis": "This holiday season, one angry bird will face his greatest challenge yet, surviving fatherhood… while saving the world!",
+    "runtime": 98,
+    "genres": [
+     "Animated",
+     "Family Film"
+    ],
+    "rating": "PG",
+    "youtube": "a9DB_aUMzME",
+    "release": "2026-12-23",
+    "cast": [
+     "Jason Sudeikis",
+     "Josh Gad",
+     "Rachel Bloom",
+     "Danny McBride",
+     "Anthony Padilla",
+     "Ian Hecox"
+    ],
+    "directors": [
+     "John Rice"
+    ],
+    "video": "https://m.boxoffice.media/mp4/365700_high.mp4"
+   },
+   "links": {
+    "3674": "https://www.emagine-entertainment.com/movies/the-angry-birds-movie-3/"
+   },
+   "showtimes": {
+    "2026-12-22": {
+     "3674": [
+      {
+       "time": "12:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "14:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "17:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "19:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "22:00",
+       "format": "",
+       "ticket_url": null
+      }
+     ],
+     "X0TUX": [
+      {
+       "time": "12:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/1f2523d8-a769-56be-abf5-f2a2adc2fde9"
+      },
+      {
+       "time": "15:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5f884e60-e587-5c22-9eda-a0d5233887ec"
+      },
+      {
+       "time": "18:30",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/32d5985d-fd50-517d-995a-c9c5296115e4"
+      },
+      {
+       "time": "21:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9445bc67-04ac-5983-bc14-6e4ff58417a1"
+      }
+     ]
+    },
+    "2026-12-29": {
+     "3674": [
+      {
+       "time": "10:35",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "13:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "15:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "18:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "20:30",
+       "format": "",
+       "ticket_url": null
+      }
+     ],
+     "X0TUX": [
+      {
+       "time": "10:15",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/52951b92-236f-5d5d-af58-e626372d7edb"
+      },
+      {
+       "time": "12:45",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4abf6973-5a7d-5fbc-9398-e39bccd75633"
+      },
+      {
+       "time": "15:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/4d5a6a33-ffc0-586a-862e-7bd631f8baf6"
+      },
+      {
+       "time": "18:30",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2ef2d616-bf34-50fd-a220-6d53b7e60ded"
+      },
+      {
+       "time": "21:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2a12df0d-4cdc-51e2-ae53-28e1eb4553ae"
       }
      ]
     }
@@ -1525,49 +1782,44 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/the-cat-in-the-hat/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:00",
+       "time": "14:30",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "15:30",
+       "time": "17:15",
        "format": "",
        "ticket_url": null
       },
       {
-       "time": "18:10",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "20:45",
+       "time": "19:45",
        "format": "",
        "ticket_url": null
       }
      ],
      "X0TUX": [
       {
-       "time": "10:15",
+       "time": "10:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/97bd9b98-6c42-5c62-b78b-1e9c850fddb0"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/cb5f9bf9-f6d9-5f7e-b3f1-5d3701ca2753"
       },
       {
-       "time": "13:00",
+       "time": "12:45",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/7fa3354a-52bd-50c0-b76d-c431b357dbdc"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9988c39e-41fe-5139-869f-40ac7e86448f"
       },
       {
-       "time": "15:45",
+       "time": "15:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8a4af63f-cf3a-58e0-9413-96d6a1541ed8"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/7180fb80-31ee-5822-b2d4-f00fda02f699"
       },
       {
-       "time": "18:35",
+       "time": "18:20",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/16ebe863-c39f-5b3c-8e38-9cf296cbb1a3"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/37a88071-1682-52a5-b040-1ae70df86d3c"
       }
      ]
     }
@@ -1604,36 +1856,31 @@ window.MOVIE_DATA = {
     "3674": "https://www.emagine-entertainment.com/movies/the-hunger-games-sunrise-on-the-reaping/"
    },
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "3674": [
       {
-       "time": "13:30",
-       "format": "3D",
+       "time": "13:20",
+       "format": "",
        "ticket_url": null
       },
       {
        "time": "14:30",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "15:45",
        "format": "Emx",
        "ticket_url": null
       },
       {
-       "time": "15:30",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "16:15",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "17:00",
+       "time": "16:45",
        "format": "",
        "ticket_url": null
       },
       {
        "time": "18:00",
-       "format": "Emx",
+       "format": "",
        "ticket_url": null
       },
       {
@@ -1642,61 +1889,46 @@ window.MOVIE_DATA = {
        "ticket_url": null
       },
       {
-       "time": "19:45",
-       "format": "",
-       "ticket_url": null
-      },
-      {
-       "time": "20:30",
+       "time": "20:15",
        "format": "",
        "ticket_url": null
       },
       {
        "time": "21:30",
-       "format": "Emx",
+       "format": "",
        "ticket_url": null
       }
      ],
      "X0TUX": [
       {
-       "time": "10:30",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/66bd66d7-a9dc-57ff-9830-8f20e4767105"
-      },
-      {
-       "time": "11:30",
+       "time": "11:15",
        "format": "IMAX, Recliners",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/b9ed6eb2-4c8c-5ca9-9003-94656d409105"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5d0f59f9-184d-572b-81b4-8a856ead2ead"
       },
       {
        "time": "12:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/79bd1434-e829-5797-9c4e-b4c097db39f2"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/6f3d6f64-9c2c-53be-90e3-670af74a5689"
       },
       {
-       "time": "15:00",
+       "time": "14:45",
        "format": "IMAX, Recliners",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/68865300-8305-50f2-98d4-df578724f2c1"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a3f43da5-106f-5fbb-b7b7-daeae2f98222"
       },
       {
        "time": "16:00",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5d78f5e8-5103-59e8-bd02-aed0cc0ac33a"
-      },
-      {
-       "time": "18:30",
-       "format": "IMAX, Recliners",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/e71a2f24-8b92-56bc-9730-04e2489c44fa"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/308e6841-242c-51a9-b832-9b1cccc660c1"
       },
       {
        "time": "19:30",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/90ced170-e479-51ea-89d1-ae9f8343d489"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c4c81ebf-563b-5b4a-8348-0fe8ccb9fadf"
       },
       {
        "time": "22:00",
-       "format": "IMAX, Recliners",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/18b053ba-7470-5997-863c-2e6eddbe6689"
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/abcbe0af-63f9-5f72-97df-d5d948fb6319"
       }
      ]
     }
@@ -1741,6 +1973,43 @@ window.MOVIE_DATA = {
        "time": "18:45",
        "format": "",
        "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d0fe5c05-99fd-5c1d-bd3c-d893de00cc8d"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "Train",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/2e/81/2e81e3919d551bd1d3f4bddfce910c22.jpg",
+    "synopsis": "A routine train journey turns into a high-stakes crisis when the brakes fail and armed adversaries take control. As violence, mystery and hidden motives unfold aboard the moving train, a man fights to rescue the hostages while authorities race to stop it.",
+    "runtime": 153,
+    "genres": [
+     "Action",
+     "Thriller"
+    ],
+    "rating": "NR",
+    "cast": [
+     "Vijay Sethupathi",
+     "Shruti Haasan",
+     "Jayaram",
+     "Nassar",
+     "Yugi Sethu",
+     "Narain"
+    ],
+    "directors": [
+     "Mysskin"
+    ],
+    "release": "2026-12-04"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-12-08": {
+     "X0TUX": [
+      {
+       "time": "21:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/d485ddbe-45af-5d40-9ef4-cbdef76a8dd6"
       }
      ]
     }
@@ -1830,6 +2099,127 @@ window.MOVIE_DATA = {
    }
   },
   {
+   "title": "Vrushakarma",
+   "details": {
+    "poster": "https://all.web.img.acsta.net/img/6b/65/6b6521d59c2e2a11af3ede2c85ff6759.jpeg",
+    "synopsis": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+    "runtime": 165,
+    "genres": [
+     "Fantasy",
+     "Thriller"
+    ],
+    "rating": "NR",
+    "cast": [
+     "Naga Chaitanya Akkineni",
+     "Meenakshi Chaudhary",
+     "Sparsh Shrivastava"
+    ],
+    "directors": [
+     "Karthik Varma Dandu"
+    ],
+    "release": "2026-12-04"
+   },
+   "links": {},
+   "showtimes": {
+    "2026-12-08": {
+     "X0TUX": [
+      {
+       "time": "17:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/c20b2815-fb56-52f4-a280-988c696aaa55"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "Werwulf",
+   "details": {
+    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/11/Werwulf_OfficialPoster-600x889.jpg",
+    "synopsis": "Witness Robert Eggers’ most visceral and haunting experience yet. Focus Features presents WERWULF, a harrowing tale of devotion, damnation and the devil within.",
+    "runtime": 120,
+    "genres": [
+     "Horror"
+    ],
+    "rating": "R",
+    "youtube": "cmjpadVj-Vk",
+    "release": "2026-12-25",
+    "cast": [
+     "Aaron Taylor-Johnson",
+     "Lily-Rose Depp",
+     "Willem Dafoe",
+     "Bodhi Rae Breathnach",
+     "Ralph Ineson",
+     "Vidal Arzoni"
+    ],
+    "directors": [
+     "Robert Eggers"
+    ],
+    "video": "https://m.boxoffice.media/mp4/385177_high.mp4"
+   },
+   "links": {
+    "3674": "https://www.emagine-entertainment.com/movies/werwulf/"
+   },
+   "showtimes": {
+    "2026-12-29": {
+     "3674": [
+      {
+       "time": "11:15",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "14:15",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "17:00",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "19:45",
+       "format": "",
+       "ticket_url": null
+      },
+      {
+       "time": "22:30",
+       "format": "",
+       "ticket_url": null
+      }
+     ],
+     "X0TUX": [
+      {
+       "time": "10:20",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/776a2f4a-6a67-5671-a092-977137b38d9d"
+      },
+      {
+       "time": "13:15",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/8be18f35-7cb1-5840-a7fd-f8007e516f2c"
+      },
+      {
+       "time": "16:10",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/3200076a-bd88-55f6-bad3-cdfa9786e64f"
+      },
+      {
+       "time": "19:05",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/2003ed88-0ac6-5551-a4bd-d86fb59eeb02"
+      },
+      {
+       "time": "22:00",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/db08b065-ff79-569d-9f69-ec43ae61676a"
+      }
+     ]
+    }
+   }
+  },
+  {
    "title": "White Christmas",
    "details": {
     "poster": "https://cms-assets.webediamovies.pro/production/275/e0206d03791921006204b88dce0763f8.jpg",
@@ -1899,22 +2289,27 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "X0TUX": [
       {
-       "time": "14:50",
+       "time": "10:20",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/df14c7ad-b495-55ab-ac5f-b304b22c7390"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/72bf208f-7c91-54c2-9024-89c472125383"
       },
       {
-       "time": "17:45",
+       "time": "13:15",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5a53f385-aac7-5249-98b0-93e9553dbca5"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/202b98eb-308d-55f7-8f9f-5f392f85e7c8"
       },
       {
-       "time": "20:45",
+       "time": "16:05",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/fce0d048-c167-5076-a1d7-0e0495120fd9"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/706b44d7-9c32-5f63-b050-55f004161192"
+      },
+      {
+       "time": "18:50",
+       "format": "",
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/a33c48d5-9b9d-50b5-aa90-715e95f4d4db"
       }
      ]
     }
@@ -1949,71 +2344,17 @@ window.MOVIE_DATA = {
    },
    "links": {},
    "showtimes": {
-    "2026-12-01": {
+    "2026-12-08": {
      "X0TUX": [
       {
-       "time": "20:40",
+       "time": "15:40",
        "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/26287b9b-06c1-58b4-b972-5fe462588aa6"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "title": "You Can See Everything",
-   "details": {
-    "poster": "https://www.emagine-entertainment.com/wp-content/uploads/2026/09/YouCanSeeEverything2.jpg",
-    "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-    "runtime": 175,
-    "genres": [
-     "Biography",
-     "Documentary"
-    ],
-    "rating": "R",
-    "youtube": "HvW_N5p1q44",
-    "release": "2026-10-16",
-    "cast": [
-     "Elizabeth Holmes (II)",
-     "Nathan Fielder",
-     "Lance Oppenheim",
-     "Gary Wilmes",
-     "Phillip Andre Botello",
-     "Christopher Abbott"
-    ],
-    "directors": [
-     "Nathan Fielder",
-     "Lance Oppenheim"
-    ],
-    "video": "https://m.boxoffice.media/mp4/425170_high.mp4"
-   },
-   "links": {
-    "3674": "https://www.emagine-entertainment.com/movies/you-can-see-everything/"
-   },
-   "showtimes": {
-    "2026-12-01": {
-     "3674": [
-      {
-       "time": "13:50",
-       "format": "",
-       "ticket_url": null
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/5ae35d2e-be61-5565-a18d-5e5c309703aa"
       },
       {
-       "time": "20:15",
+       "time": "21:15",
        "format": "",
-       "ticket_url": null
-      }
-     ],
-     "X0TUX": [
-      {
-       "time": "11:00",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/15b43f18-93fc-52b5-8c27-7e4b1d556e0d"
-      },
-      {
-       "time": "21:20",
-       "format": "",
-       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/db342401-3cf3-5384-948e-6359cfb6814d"
+       "ticket_url": "https://booking.mjrtheatres.com/launch/ticketing/9771841a-b88a-59cc-ba05-7d1567dece11"
       }
      ]
     }
